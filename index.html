@@ -1,0 +1,582 @@
+`
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horaire — 5 décembre | La meilleure squad Fortnite</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Polices Google Fonts (Anton style Fortnite + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icônes Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'fortnite': ['"Anton"', 'sans-serif'],
+                        'sans': ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        'fn-dark': '#090a12',
+                        'fn-card': '#121526',
+                        'fn-purple': '#9d4edd',
+                        'fn-blue': '#00d2ff',
+                        'fn-yellow': '#ffea00',
+                        'fn-legendary': '#ff7b00'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #090a12;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(157, 78, 221, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(0, 210, 255, 0.18) 0%, transparent 45%),
+                linear-gradient(180deg, rgba(9, 10, 18, 0.85) 0%, #090a12 100%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        .fortnite-title {
+            letter-spacing: 0.04em;
+            text-shadow: 0 4px 20px rgba(0, 210, 255, 0.45);
+            transform: skewX(-4deg);
+        }
+
+        @keyframes popInGold {
+            0% {
+                opacity: 0;
+                transform: scale(0.85) translateY(10px);
+            }
+            70% {
+                transform: scale(1.03) translateY(0);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .animate-gold-reveal {
+            animation: popInGold 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes pageSlideIn {
+            0% {
+                opacity: 0;
+                transform: translateY(14px) scale(0.985);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .animate-page-enter {
+            animation: pageSlideIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="text-white font-sans min-h-screen bg-grid flex items-start sm:items-center justify-center py-6 sm:py-12 px-4">
+
+    <!-- Conteneur Principal -->
+    <main class="max-w-2xl w-full mx-auto">
+        
+        <!-- ========================================================= -->
+        <!-- VUE 1 : ACCUEIL / HORAIRE DU 5 DÉCEMBRE                   -->
+        <!-- ========================================================= -->
+        <div id="view-home" class="animate-page-enter">
+            <!-- Bannière Créateur tout en haut -->
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-fn-yellow/20 via-fn-yellow/30 to-fn-yellow/20 border-2 border-fn-yellow px-5 py-2 rounded-xl shadow-[0_0_25px_rgba(255,234,0,0.3)] backdrop-blur-md">
+                    <i data-lucide="sparkles" class="w-4 h-4 sm:w-5 sm:h-5 text-fn-yellow shrink-0"></i>
+                    <span class="font-fortnite text-base sm:text-xl tracking-wider uppercase text-fn-yellow drop-shadow">
+                        SITE CRÉÉ PAR JAYCOB !
+                    </span>
+                </div>
+            </div>
+
+            <!-- En-tête -->
+            <header class="text-center mb-8">
+                <!-- Titre Principal -->
+                <h1 class="font-fortnite text-5xl sm:text-6xl md:text-7xl uppercase tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-slate-300 fortnite-title mb-3">
+                    HORAIRE - 5 DÉCEMBRE
+                </h1>
+
+                <!-- Sous-titre / Groupe -->
+                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-fn-purple/25 to-fn-blue/25 border border-fn-purple/60 px-4 py-1.5 rounded-full backdrop-blur-md shadow-[0_0_20px_rgba(157,78,221,0.25)]">
+                    <i data-lucide="crown" class="w-4 h-4 text-fn-yellow"></i>
+                    <span class="text-xs sm:text-sm font-extrabold tracking-wider uppercase text-fn-blue">
+                        LA MEILLEURE SQUAD FORTNITE
+                    </span>
+                </div>
+            </header>
+
+            <!-- Bloc Infos Squad AVANT l'horaire -->
+            <section class="mb-8 bg-gradient-to-br from-fn-card via-fn-card to-fn-blue/10 border-2 border-fn-blue/50 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-[0_0_25px_rgba(0,210,255,0.15)] space-y-3">
+                <!-- Membres inscrits -->
+                <div class="flex items-start sm:items-center gap-3 bg-fn-dark/70 border border-slate-700/80 rounded-xl p-3">
+                    <div class="w-9 h-9 rounded-lg bg-fn-blue/20 border border-fn-blue/40 text-fn-blue flex items-center justify-center shrink-0">
+                        <i data-lucide="users" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wide leading-snug">
+                        <span class="text-fn-blue">MEMBRE :</span>
+                        <span class="text-slate-300">INSCRITS :</span>
+                        <span class="text-white">CHRISTOPHE ...</span>
+                    </div>
+                </div>
+
+                <!-- Organisateurs -->
+                <div class="flex items-start sm:items-center gap-3 bg-fn-dark/70 border border-slate-700/80 rounded-xl p-3">
+                    <div class="w-9 h-9 rounded-lg bg-fn-purple/20 border border-fn-purple/40 text-fn-purple flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wide leading-snug">
+                        <span class="text-fn-purple">ORGANISATEUR :</span>
+                        <span class="text-white">JAYCOB ET LOGAN</span>
+                    </div>
+                </div>
+
+                <!-- Chef du groupe -->
+                <div class="flex items-start sm:items-center gap-3 bg-fn-dark/70 border border-fn-yellow/40 rounded-xl p-3">
+                    <div class="w-9 h-9 rounded-lg bg-fn-yellow/20 border border-fn-yellow/50 text-fn-yellow flex items-center justify-center shrink-0">
+                        <i data-lucide="crown" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wide leading-snug">
+                        <span class="text-fn-yellow">CHEF DU GROUPE JEU FORTNITE :</span>
+                        <span class="text-white">JAYCOB</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline / Liste visuelle des 6 étapes (Sans clics ni cases à cocher) -->
+            <section class="relative space-y-4">
+                <!-- Ligne verticale décorative de timeline -->
+                <div class="hidden sm:block absolute left-8 top-6 bottom-6 w-0.5 bg-gradient-to-b from-fn-blue via-fn-purple to-fn-yellow opacity-40"></div>
+
+                <!-- Étape 1 -->
+                <div class="relative bg-fn-card/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-blue/15 border border-fn-blue/40 text-fn-blue flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="headset" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-dark border border-slate-600 text-xs font-fortnite flex items-center justify-center text-white">1</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-fn-yellow bg-fn-yellow/10 border border-fn-yellow/30 px-2.5 py-0.5 rounded-md mb-1.5">
+                            12:00
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            En appel dans le groupe « La meilleure squad Fortnite »
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Étape 2 -->
+                <div class="relative bg-fn-card/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-purple/15 border border-fn-purple/40 text-fn-purple flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="flame" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-dark border border-slate-600 text-xs font-fortnite flex items-center justify-center text-white">2</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-fn-blue bg-fn-blue/10 border border-fn-blue/30 px-2.5 py-0.5 rounded-md mb-1.5">
+                            12:00 à 13:00
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            On tryhard jusqu'à 1h
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Étape 3 -->
+                <div class="relative bg-fn-card/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-yellow/15 border border-fn-yellow/40 text-fn-yellow flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-dark border border-slate-600 text-xs font-fortnite flex items-center justify-center text-white">3</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-fn-yellow bg-fn-yellow/10 border border-fn-yellow/30 px-2.5 py-0.5 rounded-md mb-1.5">
+                            13:01
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            À 1:01 on se prépare
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Étape 4 (Moment clé) -->
+                <div class="relative bg-gradient-to-r from-fn-card via-fn-card to-fn-purple/20 border-2 border-fn-purple/70 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-[0_0_25px_rgba(157,78,221,0.2)] flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-purple/25 border border-fn-purple/60 text-fn-purple flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="skull" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-purple border border-purple-300 text-xs font-fortnite flex items-center justify-center text-white">4</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-white bg-fn-purple/40 border border-fn-purple/60 px-2.5 py-0.5 rounded-md mb-1.5">
+                            13:30
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            1:30 on lance le mode Requiem (MOI)
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Étape 5 -->
+                <div class="relative bg-fn-card/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-blue/15 border border-fn-blue/40 text-fn-blue flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="swords" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-dark border border-slate-600 text-xs font-fortnite flex items-center justify-center text-white">5</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-fn-blue bg-fn-blue/10 border border-fn-blue/30 px-2.5 py-0.5 rounded-md mb-1.5">
+                            Ensuite
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            On joue
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Étape 6 -->
+                <div class="relative bg-fn-card/90 border border-slate-700/80 rounded-2xl p-4 sm:p-5 backdrop-blur-md shadow-lg flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-fn-yellow/15 border border-fn-yellow/40 text-fn-yellow flex items-center justify-center shrink-0 relative z-10 shadow-inner">
+                        <i data-lucide="compass" class="w-6 h-6"></i>
+                        <span class="absolute -top-2 -left-2 w-6 h-6 rounded-md bg-fn-dark border border-slate-600 text-xs font-fortnite flex items-center justify-center text-white">6</span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <span class="inline-block text-xs font-extrabold uppercase tracking-wider text-fn-yellow bg-fn-yellow/10 border border-fn-yellow/30 px-2.5 py-0.5 rounded-md mb-1.5">
+                            Après
+                        </span>
+                        <h2 class="text-base sm:text-lg font-extrabold text-white leading-snug">
+                            On voit on fait quoi par la suite
+                        </h2>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Section spéciale tout en bas : Chasse aux trésors & Navigation vers les pages Récompenses -->
+            <footer class="mt-10 bg-gradient-to-b from-fn-card to-amber-950/30 border-2 border-fn-yellow/70 rounded-2xl p-5 sm:p-6 text-center backdrop-blur-md shadow-[0_0_30px_rgba(255,234,0,0.2)]">
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-fn-yellow/20 border border-fn-yellow/50 text-fn-yellow mb-3 shadow-inner">
+                    <i data-lucide="gem" class="w-6 h-6"></i>
+                </div>
+
+                <p class="font-fortnite text-2xl sm:text-3xl tracking-wider uppercase text-fn-yellow drop-shadow mb-6">
+                    BONNE CHANCE POUR TROUVER DES TRÉSORS !
+                </p>
+
+                <!-- Grille des 2 boutons de navigation (Empilés sur mobile, côte à côte sur écran moyen+) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Bouton 1 : Récompenses Garanties (Doré / Or) -->
+                    <button 
+                        type="button"
+                        onclick="afficherVue('view-garanti')"
+                        class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-fn-yellow via-amber-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 active:scale-95 text-fn-dark font-fortnite text-lg sm:text-xl tracking-wider uppercase px-5 py-4 rounded-xl border-2 border-white/85 shadow-[0_5px_0_#b45309,0_10px_25px_rgba(255,234,0,0.35)] transition-all cursor-pointer">
+                        <i data-lucide="gift" class="w-6 h-6 stroke-[2.5] shrink-0"></i>
+                        <span>VOIR LES RÉCOMPENSES GARANTIES</span>
+                    </button>
+
+                    <!-- Bouton 2 : Récompense Légendaire (Orange / Or flamboyant) -->
+                    <button 
+                        type="button"
+                        onclick="afficherVue('view-legendaire')"
+                        class="w-full inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-orange-400 via-orange-500 to-amber-600 hover:from-orange-300 hover:to-orange-500 active:scale-95 text-white font-fortnite text-lg sm:text-xl tracking-wider uppercase px-5 py-4 rounded-xl border-2 border-amber-200/90 shadow-[0_5px_0_#9a3412,0_10px_25px_rgba(255,123,0,0.45)] transition-all cursor-pointer">
+                        <i data-lucide="crown" class="w-6 h-6 stroke-[2.5] text-fn-yellow shrink-0"></i>
+                        <span class="drop-shadow">RÉCOMPENSE LÉGENDAIRE</span>
+                    </button>
+                </div>
+            </footer>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VUE 2 : PAGE RÉCOMPENSES GARANTIES & CHANCE BOOSTÉE       -->
+        <!-- ========================================================= -->
+        <div id="view-garanti" class="hidden">
+            <!-- Barre supérieure avec gros bouton RETOUR -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <button 
+                    type="button"
+                    onclick="afficherVue('view-home')"
+                    class="inline-flex items-center gap-2 bg-fn-card hover:bg-slate-800 active:scale-95 text-white font-fortnite text-lg sm:text-xl tracking-wider uppercase px-5 py-3 rounded-xl border-2 border-fn-yellow/80 shadow-[0_4px_0_#92400e,0_8px_20px_rgba(255,234,0,0.2)] transition-all cursor-pointer">
+                    <i data-lucide="arrow-left" class="w-5 h-5 text-fn-yellow stroke-[2.5]"></i>
+                    <span>← RETOUR À L'HORAIRE</span>
+                </button>
+
+                <span class="inline-flex items-center gap-1.5 bg-fn-yellow/15 border border-fn-yellow/50 px-3.5 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider text-fn-yellow">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    <span>100 % GARANTI</span>
+                </span>
+            </div>
+
+            <!-- En-tête de la page Garanties -->
+            <header class="text-center mb-7">
+                <h1 class="font-fortnite text-4xl sm:text-6xl uppercase tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-fn-yellow via-amber-300 to-amber-500 fortnite-title mb-2">
+                    RÉCOMPENSES GARANTIES
+                </h1>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-widest text-slate-300">
+                    BUTIN OFFICIEL DU 5 DÉCEMBRE — LA MEILLEURE SQUAD FORTNITE
+                </p>
+            </header>
+
+            <!-- Carte Principale : Récompense Garantie -->
+            <section class="mb-8 bg-gradient-to-br from-amber-500/25 via-fn-card to-fn-yellow/20 border-2 border-fn-yellow rounded-2xl p-6 text-center backdrop-blur-md shadow-[0_0_35px_rgba(255,234,0,0.3)] relative overflow-hidden">
+                <div class="inline-flex items-center gap-2 bg-fn-yellow text-fn-dark font-extrabold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full mb-4 shadow">
+                    <i data-lucide="award" class="w-4 h-4 stroke-[2.5]"></i>
+                    <span>RÉCOMPENSE PRINCIPALE GARANTIE</span>
+                </div>
+
+                <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-b from-fn-yellow/30 to-amber-600/30 border-2 border-fn-yellow flex items-center justify-center text-fn-yellow shadow-[0_0_20px_rgba(255,234,0,0.4)]">
+                    <i data-lucide="user-check" class="w-9 h-9"></i>
+                </div>
+
+                <h2 class="font-fortnite text-3xl sm:text-5xl tracking-wide uppercase text-white drop-shadow-[0_3px_12px_rgba(255,234,0,0.65)] mb-2">
+                    UN DES 5 SKINS CAPITAINE DORÉ
+                </h2>
+                <p class="text-xs sm:text-sm font-semibold text-amber-200">
+                    Débloqué automatiquement pour les participants de la session !
+                </p>
+            </section>
+
+            <!-- Sous-catégorie : CHANCE BOOSTÉE -->
+            <section class="bg-fn-card/95 border-2 border-fn-blue/60 rounded-2xl p-5 sm:p-6 backdrop-blur-md shadow-[0_0_30px_rgba(0,210,255,0.2)]">
+                <!-- Titre Sous-catégorie -->
+                <div class="flex items-center justify-between gap-2 border-b border-slate-700/80 pb-4 mb-5">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-10 h-10 rounded-xl bg-fn-blue/20 border border-fn-blue/50 text-fn-blue flex items-center justify-center shrink-0">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-fortnite text-2xl sm:text-3xl tracking-wider uppercase text-fn-blue leading-none">
+                                CHANCE BOOSTÉE
+                            </h3>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                                TAUX DE DROP SPÉCIAL ÉVÉNEMENT
+                            </span>
+                        </div>
+                    </div>
+                    <span class="bg-fn-blue/20 border border-fn-blue/50 text-fn-blue text-xs font-extrabold uppercase px-3 py-1 rounded-lg">
+                        ACTIF
+                    </span>
+                </div>
+
+                <!-- Liste des 3 éléments façon loot/boutique Fortnite -->
+                <div class="space-y-3.5">
+                    <!-- Élément 1 : TOKEN PIRATE SHOP -->
+                    <div class="bg-gradient-to-r from-fn-dark via-fn-dark to-fn-yellow/15 border-2 border-fn-yellow/60 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-md">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-fn-yellow/20 border border-fn-yellow/50 text-fn-yellow flex items-center justify-center shrink-0">
+                                <i data-lucide="coins" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300 block">
+                                    BOUTIQUE PIRATE
+                                </span>
+                                <h4 class="font-fortnite text-xl sm:text-2xl tracking-wide uppercase text-white">
+                                    TOKEN PIRATE SHOP
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="self-start sm:self-center bg-gradient-to-r from-fn-yellow to-amber-400 text-fn-dark font-fortnite text-lg sm:text-xl tracking-wider uppercase px-4 py-1.5 rounded-lg border border-white shadow">
+                            X10 DE CHANCE
+                        </div>
+                    </div>
+
+                    <!-- Élément 2 : AUTRE RÉCOMPENSE AUTRE QUE (TOKENS, VOITURE, SKINS) -->
+                    <div class="bg-gradient-to-r from-fn-dark via-fn-dark to-fn-purple/20 border-2 border-fn-purple/60 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-md">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-fn-purple/20 border border-fn-purple/50 text-fn-purple flex items-center justify-center shrink-0">
+                                <i data-lucide="sparkles" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-purple-300 block">
+                                    BUTIN MYSTÈRE
+                                </span>
+                                <h4 class="font-fortnite text-lg sm:text-xl tracking-wide uppercase text-white leading-snug">
+                                    AUTRE RÉCOMPENSE AUTRE QUE (TOKENS, VOITURE, SKINS)
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="self-start sm:self-center bg-gradient-to-r from-fn-purple to-purple-500 text-white font-fortnite text-lg sm:text-xl tracking-wider uppercase px-4 py-1.5 rounded-lg border border-purple-200/70 shadow shrink-0">
+                            X10
+                        </div>
+                    </div>
+
+                    <!-- Élément 3 : VOITURE -->
+                    <div class="bg-fn-dark/85 border border-slate-700 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-slate-800 border border-slate-600 text-slate-300 flex items-center justify-center shrink-0">
+                                <i data-lucide="car" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 block">
+                                    VÉHICULES
+                                </span>
+                                <h4 class="font-fortnite text-xl sm:text-2xl tracking-wide uppercase text-slate-200">
+                                    VOITURE
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="self-start sm:self-center bg-slate-800 text-slate-300 font-extrabold text-xs sm:text-sm tracking-wider uppercase px-3.5 py-2 rounded-lg border border-slate-600">
+                            AUCUN BOOST PUBLIÉ
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gros bouton RETOUR en bas -->
+            <div class="mt-8 text-center">
+                <button 
+                    type="button"
+                    onclick="afficherVue('view-home')"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-slate-700 to-slate-800 hover:from-slate-600 hover:to-slate-700 active:scale-95 text-white font-fortnite text-xl tracking-wider uppercase px-8 py-4 rounded-xl border-2 border-fn-yellow/80 shadow-[0_5px_0_#1e293b,0_10px_20px_rgba(0,0,0,0.4)] transition-all cursor-pointer">
+                    <i data-lucide="arrow-left" class="w-6 h-6 text-fn-yellow stroke-[2.5]"></i>
+                    <span>← RETOUR À L'HORAIRE</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VUE 3 : PAGE RÉCOMPENSE LÉGENDAIRE                        -->
+        <!-- ========================================================= -->
+        <div id="view-legendaire" class="hidden">
+            <!-- Barre supérieure avec gros bouton RETOUR -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <button 
+                    type="button"
+                    onclick="afficherVue('view-home')"
+                    class="inline-flex items-center gap-2 bg-fn-card hover:bg-slate-800 active:scale-95 text-white font-fortnite text-lg sm:text-xl tracking-wider uppercase px-5 py-3 rounded-xl border-2 border-orange-400 shadow-[0_4px_0_#9a3412,0_8px_20px_rgba(255,123,0,0.25)] transition-all cursor-pointer">
+                    <i data-lucide="arrow-left" class="w-5 h-5 text-orange-400 stroke-[2.5]"></i>
+                    <span>← RETOUR À L'HORAIRE</span>
+                </button>
+
+                <span class="inline-flex items-center gap-1.5 bg-orange-500/20 border border-orange-400 px-3.5 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider text-orange-300">
+                    <i data-lucide="flame" class="w-4 h-4 text-orange-400"></i>
+                    <span>RARETÉ LÉGENDAIRE</span>
+                </span>
+            </div>
+
+            <!-- En-tête de la page Légendaire -->
+            <header class="text-center mb-7">
+                <h1 class="font-fortnite text-4xl sm:text-6xl uppercase tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-fn-yellow via-orange-400 to-orange-600 fortnite-title mb-2">
+                    RÉCOMPENSE LÉGENDAIRE
+                </h1>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-widest text-orange-200/90">
+                    TRÉSOR LÉGENDAIRE DU 5 DÉCEMBRE
+                </p>
+            </header>
+
+            <!-- Carte Légendaire Fortnite style Coffre / Couronne -->
+            <section class="mb-7 bg-gradient-to-b from-orange-500/30 via-fn-card to-amber-900/40 border-2 border-orange-400 rounded-2xl p-6 sm:p-8 text-center backdrop-blur-md shadow-[0_0_45px_rgba(255,123,0,0.4)] relative overflow-hidden">
+                <!-- Badge Rareté -->
+                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-5 border border-amber-200/80 shadow-lg">
+                    <i data-lucide="crown" class="w-4 h-4 text-fn-yellow"></i>
+                    <span>LÉGENDAIRE • CHANCE BOOSTÉE</span>
+                </div>
+
+                <!-- Visuel Coffre / Couronne Légendaire -->
+                <div class="w-24 h-24 mx-auto mb-5 rounded-3xl bg-gradient-to-br from-fn-yellow via-orange-500 to-red-600 p-0.5 shadow-[0_0_35px_rgba(255,140,0,0.7)]">
+                    <div class="w-full h-full bg-fn-dark/85 rounded-[22px] flex items-center justify-center relative">
+                        <i data-lucide="treasure-chest" class="w-12 h-12 text-orange-400 hidden"></i>
+                        <i data-lucide="crown" class="w-12 h-12 text-fn-yellow drop-shadow-[0_0_12px_rgba(255,234,0,0.8)]"></i>
+                        <span class="absolute -bottom-2 bg-orange-500 text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full border border-amber-200">
+                            ★★★★★
+                        </span>
+                    </div>
+                </div>
+
+                <h2 class="font-fortnite text-3xl sm:text-5xl tracking-wide uppercase text-white drop-shadow-[0_3px_15px_rgba(255,123,0,0.8)] mb-3">
+                    TRÉSOR LÉGENDAIRE DU 5 DÉCEMBRE
+                </h2>
+
+                <p class="text-sm sm:text-base font-semibold text-orange-100 max-w-lg mx-auto leading-relaxed mb-6">
+                    Trouve les coffres rares pendant la session du 5 décembre avec <span class="text-fn-yellow font-extrabold">LA MEILLEURE SQUAD FORTNITE</span> pour débloquer le butin ultime de l'événement !
+                </p>
+
+                <!-- Détails des avantages légendaires -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-left">
+                    <div class="bg-fn-dark/80 border border-orange-400/50 rounded-xl p-4 flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-orange-500/20 border border-orange-400/50 text-orange-400 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="flame" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-fortnite text-lg tracking-wide uppercase text-fn-yellow">
+                                CHANCE BOOSTÉE ACTIVÉE
+                            </h3>
+                            <p class="text-xs text-slate-300 font-medium leading-snug mt-0.5">
+                                Probabilité augmentée d'obtenir des récompenses rares dans les trésors de la partie.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-fn-dark/80 border border-orange-400/50 rounded-xl p-4 flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-lg bg-fn-yellow/20 border border-fn-yellow/50 text-fn-yellow flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="trophy" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-fortnite text-lg tracking-wide uppercase text-fn-yellow">
+                                EXCLUSIVITÉ ÉVÉNEMENT
+                            </h3>
+                            <p class="text-xs text-slate-300 font-medium leading-snug mt-0.5">
+                                Réservé aux membres de la squad présents lors de l'horaire du 5 décembre.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gros bouton RETOUR en bas -->
+            <div class="mt-8 text-center">
+                <button 
+                    type="button"
+                    onclick="afficherVue('view-home')"
+                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-orange-500 to-amber-600 hover:from-orange-400 hover:to-amber-500 active:scale-95 text-white font-fortnite text-xl tracking-wider uppercase px-8 py-4 rounded-xl border-2 border-amber-200/90 shadow-[0_5px_0_#9a3412,0_10px_25px_rgba(255,123,0,0.4)] transition-all cursor-pointer">
+                    <i data-lucide="arrow-left" class="w-6 h-6 stroke-[2.5]"></i>
+                    <span>← RETOUR À L'HORAIRE</span>
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Initialisation des icônes Lucide
+        lucide.createIcons();
+
+        // Navigation fluide entre les pages (Accueil, Récompenses Garanties, Récompense Légendaire)
+        function afficherVue(idVue) {
+            const vues = ['view-home', 'view-garanti', 'view-legendaire'];
+            
+            vues.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) {
+                    if (id === idVue) {
+                        el.classList.remove('hidden');
+                        el.classList.remove('animate-page-enter');
+                        void el.offsetWidth; // relance l'animation d'apparition
+                        el.classList.add('animate-page-enter');
+                    } else {
+                        el.classList.add('hidden');
+                    }
+                }
+            });
+
+            // Remonte en haut de l'écran de manière fluide (pratique sur mobile)
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
